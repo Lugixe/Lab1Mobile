@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">MobLab1</string>
+    <string name="my_name">Maxim Nelyubin</string>
+    <string name="my_group">Group: B23-191-3, Course 3</string>
+    <string name="my_email">maximnelno@gmail.com</string>
+    <string name="contact_label">Contact me:</string>
+    <string name="logo_desc">Android Logo</string>
+</resources>

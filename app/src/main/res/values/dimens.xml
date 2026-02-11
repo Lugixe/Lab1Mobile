@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="margin_small">8dp</dimen>
+    <dimen name="margin_standard">16dp</dimen>
+    <dimen name="margin_large">32dp</dimen>
+
+    <dimen name="logo_size">120dp</dimen>
+    <dimen name="logo_size_tablet">200dp</dimen>
+
+    <dimen name="text_size_name">24sp</dimen>
+    <dimen name="text_size_group">18sp</dimen>
+    <dimen name="text_size_contact">16sp</dimen>
+</resources>
